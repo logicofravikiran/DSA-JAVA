@@ -1,4 +1,4 @@
-package DSA50;
+package DSA50.Numbers;
 
 public class ArmstrongNumber {
     public static void main(String[] args) {
