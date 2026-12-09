@@ -18,6 +18,7 @@ public class EleWithMin_and_Max_Frequency {
         System.out.println(Arrays.toString(arr));
 
         System.out.println(chatMethod(arr));
+        System.out.println(elementswithMinAndMaxFrequency(arr));
         sc.close();
     }
 

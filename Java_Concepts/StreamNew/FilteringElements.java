@@ -11,6 +11,7 @@ public class FilteringElements {
 
         List<Integer> list = Arrays.asList(1, 2, 3, 4, 5, 6);
         List<Integer> filterList = list.stream().filter(n -> n % 2 == 1).collect(Collectors.toList());
+        System.out.println(filterList);
 
     }
 }

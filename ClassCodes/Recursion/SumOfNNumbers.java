@@ -5,7 +5,7 @@ public class SumOfNNumbers {
     public static void main(String[] args) {
         int n = 10;
         int sum = sumOFNumbers(n);
-        // System.out.println(sum);
+        System.out.println(sum);
         int currentSum = 0;
         paraSumOfNumbers(n, currentSum);
     }

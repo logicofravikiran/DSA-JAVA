@@ -7,7 +7,6 @@ public class RemoveDuplicates {
     public static void main(String[] args) {
         int[] arr = { 4, 2, 4, 3, 2, 1 };
         System.out.println(Arrays.toString(removeDuplicates(arr)));
-        System.out.println(Arrays.toString(myWayRemoveDuplicates(arr)));
     }
 
     private static int[] removeDuplicates(int[] arr) {
@@ -24,15 +23,4 @@ public class RemoveDuplicates {
         return result;
     }
 
-    private static int[] myWayRemoveDuplicates(int[] arr) {
-
-        int[][] freq = new int[2][];
-
-        int counter = 0;
-
-        for (int i = 0; i < arr.length; i++) {
-
-        }
-        return arr;
-    }
 }

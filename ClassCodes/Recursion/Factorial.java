@@ -3,7 +3,7 @@ package ClassCodes.Recursion;
 public class Factorial {
     public static void main(String[] args) {
         int n = 6;
-        // System.out.println(factorialOfN(n));
+        System.out.println(factorialOfN(n));
         paraFactorial(n, 1);
     }
 

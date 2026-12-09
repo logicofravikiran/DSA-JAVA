@@ -15,6 +15,8 @@ public class CreatingStreams {
         List<String> list = Arrays.asList("Apple", "Banana", "Pineapple");
         Stream<String> stream = list.stream();
 
+        System.out.println(stream);
+
         // Stream.iterate
         // Return first 100 even Numbers
         Stream<Integer> numbers = Stream.iterate(0, n -> n + 2).limit(100);

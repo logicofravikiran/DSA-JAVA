@@ -7,6 +7,7 @@ public class BubbleSort {
         int[] arr = { 4, 2, 7, 2, 8, 4, 7, 9, 34 };
 
         descBubble(arr);
+        bubbleSort(arr);
     }
 
     private static void bubbleSort(int[] arr) {
