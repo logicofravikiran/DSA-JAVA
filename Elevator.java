@@ -17,6 +17,7 @@ public class Elevator {
         } else {
             goUp(callerFloor, currentFloor);
         }
+        sc.close();
     }
 
     public static void goUp(int callerFloor, int currentFloor) {

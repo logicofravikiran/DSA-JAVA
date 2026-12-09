@@ -1,7 +1,6 @@
 package Java_Concepts.Streams;
 
 import java.util.Arrays;
-import java.util.stream.Stream;
 
 public class SumofEvenNums {
     public static void main(String[] args) {

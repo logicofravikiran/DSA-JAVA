@@ -1,6 +1,5 @@
 package Java_Concepts.Streams;
 
-import java.util.*;
 import java.util.stream.Stream;
 
 public class CreatingStreams {

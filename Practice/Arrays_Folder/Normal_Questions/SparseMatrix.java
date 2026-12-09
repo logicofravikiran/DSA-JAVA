@@ -11,7 +11,7 @@ public class SparseMatrix {
         List<Integer> list = new LinkedList<>();
 
         HashMap<Integer, Integer> map = new HashMap<>();
-        Stack stack = new Stack<>();
+        Stack<Object> stack = new Stack<>();
 
         int i = 0;
         int j = 0;

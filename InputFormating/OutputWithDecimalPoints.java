@@ -11,7 +11,6 @@ public class OutputWithDecimalPoints {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
         Scanner sc = new Scanner(System.in);
 
-        double num = sc.nextDouble();
         double n1 = Double.parseDouble(br.readLine());
 
         System.out.println(String.format("%.3f", n1));

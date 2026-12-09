@@ -2,7 +2,7 @@ package Naive_Practice;
 
 public class DecimalToBinary {
     public static void main(String[] args) {
-        int decimal = 10;
+        int decimal = 15;
         String str = "";
 
         while (decimal > 0) {

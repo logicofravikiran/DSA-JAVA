@@ -1,7 +1,5 @@
 package Recursion;
 
-import java.util.*;
-
 public class RotateList {
 
     public ListNode rotateRight(ListNode head, int k) {

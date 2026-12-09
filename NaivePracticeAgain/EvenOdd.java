@@ -1,3 +1,5 @@
+package NaivePracticeAgain;
+
 import java.util.Scanner;
 
 public class EvenOdd {
@@ -7,6 +9,7 @@ public class EvenOdd {
         int num = sc.nextInt();
 
         System.out.println(evenOdd(num));
+        sc.close();
     }
 
     static String evenOdd(int num) {
