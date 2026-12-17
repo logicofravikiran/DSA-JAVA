@@ -1,4 +1,4 @@
-package NaivePracticeAgain;
+package NaivePracticeAgain.Strings;
 
 import java.util.Arrays;
 

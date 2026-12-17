@@ -1,4 +1,4 @@
-package NaivePracticeAgain;
+package NaivePracticeAgain.Strings;
 
 public class CountWordsInString {
     public static void main(String[] args) {
@@ -7,7 +7,6 @@ public class CountWordsInString {
     }
 
     private static int countWords(String str) {
-        int count = 0;
         str = str.trim();
         String[] arr = str.split(" ");
         return arr.length;

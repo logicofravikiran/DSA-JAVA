@@ -1,4 +1,4 @@
-package NaivePracticeAgain;
+package NaivePracticeAgain.Arrays;
 
 public class CalculatePower {
     public static void main(String[] args) {

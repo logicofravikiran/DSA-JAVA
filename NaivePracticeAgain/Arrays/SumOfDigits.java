@@ -1,4 +1,4 @@
-package NaivePracticeAgain;
+package NaivePracticeAgain.Arrays;
 
 import java.util.Scanner;
 
