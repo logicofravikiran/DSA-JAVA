@@ -1,6 +1,5 @@
 package NaivePracticeAgain.Strings;
 
-import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Set;
 
@@ -8,8 +7,8 @@ public class RemoveDuplicateCharsFromString {
     public static void main(String[] args) {
         String str = "rrrrrrrrrrrrrrrrrrr";
         str = str.toLowerCase();
-        // str = removeDuplicateCharacters(str);
-        // System.out.println(str);
+        str = removeDuplicateCharacters(str);
+        System.out.println(str);
 
         System.out.println(remove(str));
     }
