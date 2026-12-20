@@ -6,7 +6,7 @@ import java.util.Set;
 
 public class LongestConsecutiveSequence {
     public static void main(String[] args) {
-        int[] arr = { 1, 0, 2, 1 };
+        int[] arr = { 1, 0, 2, 1, 4, 8, 7, 6, 7, 5 };
         System.out.println(longestConsecutive(arr));
     }
 
@@ -17,9 +17,12 @@ public class LongestConsecutiveSequence {
             set.add(n);
         }
         int[] result = new int[set.size()];
-        for (int i : result) {
-
+        int index = 0;
+        for (Integer i : set) {
+            result[index] = i;
+            index++;
         }
+
         int maxCount = Integer.MIN_VALUE;
         int count = 1;
         for (int i = 1; i < result.length; i++) {

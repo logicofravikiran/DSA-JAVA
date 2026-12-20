@@ -11,6 +11,7 @@ public class CharHashing {
         char ch = sc.next().charAt(0);
         System.out.println(freq(str, ch));
         freqAllChar(str);
+        sc.close();
     }
 
     private static int freq(String str, char ch) {
