@@ -2,7 +2,7 @@ package Arrays_Folder.Normal_Questions;
 
 import java.util.Arrays;
 
-public class revArr {
+public class RevArr {
     public static void main(String[] args) {
         int[] arr = { 3, 5, 2, 6, 7, 9, 4 };
         // int[] arr2 = { 3, 5, 2, 6, 7, 9 };
